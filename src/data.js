@@ -9,7 +9,7 @@ export const expertise = [
 
 export const experience = [
   {
-    role: "Network and System Admin",
+    role: "Network and System Admin | AWS Cloud Platform Engineering & Infrastructure Operations",
     scope: "Functional scope: AWS Cloud Architecture | Senior Cloud & Platform Engineering | Infrastructure Automation & Security",
     company: "Numeris",
     link: "https://www.linkedin.com/in/damanpreet-singh-chadha/",
