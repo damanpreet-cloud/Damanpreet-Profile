@@ -204,7 +204,7 @@ function App() {
                 <a className="button button-outline" href="#projects">Explore Technical Projects <ArrowRight size={16} /></a>
               </div>
               <div className="hero-proof">
-                <div><strong>18+</strong><span>Years in IT</span></div>
+                <div><strong>20+</strong><span>Years in IT</span></div>
                 <i />
                 <div><strong>4+</strong><span>Years AWS in Canada</span></div>
                 <i />
@@ -246,7 +246,7 @@ function App() {
           <SectionTitle eyebrow="01 / ABOUT" title="Engineering depth." accent="Architectural thinking." />
           <div className="about-grid">
             <div className="about-main">
-              <p className="about-lead">I am an IT infrastructure and cloud architecture professional with <strong>18+ years of experience</strong> across enterprise networking, systems administration, hybrid infrastructure and public cloud, including 4+ years of hands-on AWS engineering in Canada.</p>
+              <p className="about-lead">I am an IT infrastructure and cloud architecture professional with <strong>20+ years of experience</strong> across enterprise networking, systems administration, hybrid infrastructure and public cloud, including 4+ years of hands-on AWS engineering in Canada.</p>
               <p>My career has progressed from network engineering and Linux systems administration through infrastructure leadership to cloud solution architecture. That breadth helps me connect architectural decisions to the realities of security, operations, reliability and cost.</p>
               <p>My recent work has focused on AWS foundations, Azure AKS and Entra ID, multi-account governance, private Kubernetes platforms, Terraform automation and GitHub Actions CI/CD. I personally implemented Terraform pipeline checks and OIDC-based AWS authentication across 30+ repositories, and collaborated on production Kubernetes platforms supporting five engineering teams and 30+ engineers.</p>
               <p>Security is part of how I build and operate platforms. I work with security teams on vulnerability management, patching and remediation, using Security Hub, GuardDuty, Inspector, CloudTrail and Athena for posture review and investigation, alongside Wiz and Darktrace findings.</p><p>For observability and incident triage, I have hands-on experience with Prometheus, Grafana, Splunk, Datadog and Amazon CloudWatch.</p><p>I have also led people. I managed an 11–20 person IT team with direct reports and DevOps responsibility, and today I mentor engineers through Terraform code reviews, bi-weekly AWS knowledge-sharing sessions and documentation.</p>
