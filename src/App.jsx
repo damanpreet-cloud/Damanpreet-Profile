@@ -193,11 +193,11 @@ function App() {
         <section className="hero section-wrap" id="home">
           <div className="hero-grid">
             <motion.div className="hero-copy" initial="hidden" animate="visible" variants={fadeUp}>
-              <div className="availability"><span className="availability-dot" /> OPEN TO SENIOR CLOUD & PLATFORM ENGINEER, SOLUTION ARCHITECT & CLOUD SECURITY ROLES</div>
+              <div className="availability"><span className="availability-dot" /> OPEN TO CLOUD ENGINEERING, PLATFORM, DEVOPS, SRE, ARCHITECTURE & CLOUD SECURITY ROLES</div>
               <p className="hero-kicker">HELLO, I'M</p>
               <h1>Damanpreet<br /><span className="gradient-text">Singh Chadha.</span></h1>
-              <h2>Senior Cloud & Platform Engineer <span className="hero-separator">/</span> Solutions Architect</h2>
-              <p className="hero-description">I design, secure and modernize enterprise infrastructure across AWS, Azure, hybrid cloud, networking and automation. I bring an engineering-first approach to building platforms that teams can operate with confidence.</p>
+              <h2>Senior Cloud & Platform Engineer <span className="hero-separator">/</span> AWS Solutions Architect</h2>
+              <p className="hero-description">I design, engineer and operate secure, reliable and cost-conscious cloud platforms across AWS, Azure and hybrid infrastructure. My background combines hands-on platform engineering, DevOps, SRE practices, cloud security, enterprise networking and solution architecture.</p>
               <div className="hero-actions">
                 <a className="button button-primary button-pulse" href="#simulator"><Terminal size={16} /> Try the Simulation Lab</a>
                 <a className="button button-outline" href="https://www.linkedin.com/in/damanpreet-singh-chadha/" target="_blank" rel="noreferrer"><Linkedin size={16} /> View LinkedIn</a>
@@ -229,7 +229,7 @@ function App() {
             <div className="sim-teaser-copy">
               <span className="sim-teaser-kicker"><span className="live-dot" /> INTERACTIVE · RUNS IN YOUR BROWSER</span>
               <h3>Don't just read the resume. <span className="gradient-text">Run it.</span></h3>
-              <p>Thirteen hands-on scenarios from my project work, eight of them on security and identity. Pick one and watch it play out.</p>
+              <p>Interactive browser-based demonstrations based on representative cloud, platform, security and identity scenarios. These are conceptual simulations, not live connections to AWS or Azure environments.</p>
               <p className="sim-teaser-prompt"><span>$</span> run simulation --security<i className="cursor" /></p>
             </div>
             <div className="sim-teaser-actions">
@@ -247,8 +247,8 @@ function App() {
             <div className="about-main">
               <p className="about-lead">I am an IT infrastructure and cloud architecture professional with <strong>18+ years of experience</strong> across enterprise networking, systems administration, hybrid infrastructure and public cloud.</p>
               <p>My career has progressed from network engineering and Linux systems administration through infrastructure leadership to cloud solution architecture. That breadth helps me connect architectural decisions to the realities of security, operations, reliability and cost.</p>
-              <p>My recent work has focused on AWS foundations, Azure AKS and Entra ID identity, multi-account governance, private Kubernetes platforms, Terraform automation, CI/CD identity, cloud networking and production support for engineering teams.</p>
-              <p>Security is part of how I build platforms. I work with security teams on vulnerability management and remediation, use Security Hub, GuardDuty, Inspector, CloudTrail and Athena for posture and investigation, and review findings from Wiz and Darktrace with engineering owners.</p>
+              <p>My recent work has focused on AWS foundations, Azure AKS and Entra ID, multi-account governance, private Kubernetes platforms, Terraform automation, GitHub Actions CI/CD with OIDC, cloud networking and production support for five engineering teams and 30+ engineers.</p>
+              <p>Security is part of how I build and operate platforms. I work with security teams on vulnerability management, patching and remediation, using Security Hub, GuardDuty, Inspector, CloudTrail and Athena for posture review and investigation, alongside Wiz and Darktrace findings.</p><p>For observability and incident triage, I have hands-on experience with Prometheus, Grafana, Splunk and Amazon CloudWatch.</p>
               <div className="about-callout"><Award size={20} /><div><strong>Outcome-oriented infrastructure</strong><span>Architecture that balances resilience, security, cost and operational supportability.</span></div></div>
             </div>
             <div className="about-stats">
@@ -328,7 +328,7 @@ function App() {
           <div className="contact-panel">
             <span className="eyebrow">LET'S CONNECT</span>
             <h2>Have a cloud challenge<br /><span className="gradient-text">worth solving?</span></h2>
-            <p>I'm interested in Senior Cloud & Platform Engineer, Solutions Architect and cloud security opportunities across Ontario.</p>
+            <p>I'm exploring opportunities across Ontario in Cloud Engineering, Platform Engineering, DevOps, Site Reliability Engineering, Cloud / Solutions Architecture, Principal Platform Engineering and Cloud Security.</p>
             <div className="contact-actions">
               <a className="button button-primary" href="mailto:only.daman@gmail.com"><Mail size={16} /> Email me</a>
               <a className="button button-outline" href="https://www.linkedin.com/in/damanpreet-singh-chadha/" target="_blank" rel="noreferrer"><Linkedin size={16} /> LinkedIn <ArrowUpRight size={14} /></a>
