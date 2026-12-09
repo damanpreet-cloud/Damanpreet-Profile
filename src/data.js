@@ -10,6 +10,7 @@ export const expertise = [
 export const experience = [
   {
     role: "Network and System Admin",
+    scope: "Functional scope: AWS Cloud Architecture, Platform Engineering & Infrastructure Operations",
     company: "Numeris",
     link: "https://www.linkedin.com/in/damanpreet-singh-chadha/",
     dates: "May 2022 – September 2026 · North York, Ontario, Canada",
@@ -24,7 +25,7 @@ export const experience = [
       { label: "Security operations", text: "Worked with security teams to investigate vulnerabilities, coordinate patching and track remediation. Tools included Wiz, Darktrace, Security Hub, GuardDuty, Inspector, Config and CloudTrail." },
       { label: "Monitoring & production support", text: "Supported production operations, handling around 10 incidents a week and 8–10 Jira requests a day. Used Prometheus, Grafana, Splunk, Datadog and CloudWatch to investigate issues, identify root causes and keep runbooks and operating procedures current." },
       { label: "Migration & recovery", text: "Contributed to VMware-to-AWS modernization using Migration Hub, MGN, DMS and Elastic Disaster Recovery. Also supported Veeam backups, RDS Multi-AZ and failover testing." },
-      { label: "Cost improvements", text: "Contributed to more than $100K in cumulative cloud savings through Savings Plans, rightsizing and lifecycle policies. Helped modernize a legacy FTP service with AWS Transfer Family and S3, reducing costs in that environment by about 70%." },
+      { label: "Cost improvements", text: "Contributed to approximately $100K in cumulative cloud savings through Savings Plans, rightsizing and lifecycle policies. Helped modernize a legacy FTP service with AWS Transfer Family and S3, reducing costs in that environment by about 70%." },
       { label: "Knowledge sharing", text: "Led bi-weekly AWS knowledge-sharing sessions, reviewed Terraform changes with engineers and documented architecture decisions and operating procedures in Confluence." }
     ]
   },
@@ -283,7 +284,7 @@ export const architectureTraining = [
 ];
 
 // Keep this list short: recruiters rarely wait for a long ticker to loop.
-// The $100K+ figure is cumulative across initiatives (not annual); keep it conservative until a breakdown is documented.
+// The $100K figure is cumulative across initiatives (not annual).
 export const highlights = [
   { tag: "EXPERIENCE", text: "20+ years in IT, including 4+ years of AWS engineering in Canada", href: "#experience" },
   { tag: "CERTIFIED", text: "AWS Solutions Architect – Professional and AWS Serverless Demonstrated", href: "#education" },
@@ -293,5 +294,5 @@ export const highlights = [
   { tag: "AZURE", text: "Azure AKS, VNets and Entra ID SSO alongside AWS", href: "#projects" },
   { tag: "SECURITY", text: "GitHub Actions OIDC across 30+ repositories", href: "#projects" },
   { tag: "VULN MGMT", text: "Vulnerability remediation with Wiz, Security Hub and Inspector", href: "#simulator" },
-  { tag: "COST", text: "$100K+ cumulative savings across initiatives (not annual)", href: "#about" }
+  { tag: "COST", text: "$100K cumulative savings across initiatives (not annual)", href: "#about" }
 ];
