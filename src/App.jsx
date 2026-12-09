@@ -193,7 +193,7 @@ function App() {
         <section className="hero section-wrap" id="home">
           <div className="hero-grid">
             <motion.div className="hero-copy" initial="hidden" animate="visible" variants={fadeUp}>
-              <div className="availability"><span className="availability-dot" /> OPEN TO CLOUD ENGINEERING, PLATFORM, DEVOPS, SRE, ARCHITECTURE & CLOUD SECURITY ROLES</div>
+              <div className="availability"><span className="availability-dot" /> OPEN TO CLOUD ENGINEERING, PLATFORM ENGINEERING, DEVOPS & SOLUTIONS ARCHITECTURE ROLES</div>
               <p className="hero-kicker">HELLO, I'M</p>
               <h1>Damanpreet<br /><span className="gradient-text">Singh Chadha.</span></h1>
               <h2> AWS Solutions Architect <span className="hero-separator">|</span> Senior Cloud & Platform Engineer </h2>
@@ -248,7 +248,7 @@ function App() {
             <div className="about-main">
               <p className="about-lead">I am an IT infrastructure and cloud architecture professional with <strong>18+ years of experience</strong> across enterprise networking, systems administration, hybrid infrastructure and public cloud, including 4+ years of hands-on AWS engineering in Canada.</p>
               <p>My career has progressed from network engineering and Linux systems administration through infrastructure leadership to cloud solution architecture. That breadth helps me connect architectural decisions to the realities of security, operations, reliability and cost.</p>
-              <p>My recent work has focused on AWS foundations, Azure AKS and Entra ID, multi-account governance, private Kubernetes platforms, Terraform automation, GitHub Actions CI/CD with OIDC, cloud networking and production support for five engineering teams and 30+ engineers.</p>
+              <p>My recent work has focused on AWS foundations, Azure AKS and Entra ID, multi-account governance, private Kubernetes platforms, Terraform automation and GitHub Actions CI/CD. I personally implemented Terraform pipeline checks and OIDC-based AWS authentication across 30+ repositories, and collaborated on production Kubernetes platforms supporting five engineering teams and 30+ engineers.</p>
               <p>Security is part of how I build and operate platforms. I work with security teams on vulnerability management, patching and remediation, using Security Hub, GuardDuty, Inspector, CloudTrail and Athena for posture review and investigation, alongside Wiz and Darktrace findings.</p><p>For observability and incident triage, I have hands-on experience with Prometheus, Grafana, Splunk, Datadog and Amazon CloudWatch.</p><p>I have also led people. I managed an 11–20 person IT team with direct reports and DevOps responsibility, and today I mentor engineers through Terraform code reviews, bi-weekly AWS knowledge-sharing sessions and documentation.</p>
               <div className="about-callout"><Award size={20} /><div><strong>Outcome-oriented infrastructure</strong><span>Architecture that balances resilience, security, cost and operational supportability.</span></div></div>
             </div>
@@ -330,7 +330,7 @@ function App() {
           <div className="contact-panel">
             <span className="eyebrow">LET'S CONNECT</span>
             <h2>Have a cloud challenge<br /><span className="gradient-text">worth solving?</span></h2>
-            <p>I'm exploring opportunities across Ontario in Cloud Engineering, Platform Engineering, DevOps, Site Reliability Engineering, Cloud / Solutions Architecture, Principal Platform Engineering and Cloud Security.</p>
+            <p>I'm exploring opportunities across Ontario in Senior Cloud Engineering, Cloud Platform Engineering, Senior DevOps and AWS Solutions Architecture.</p>
             <div className="contact-actions">
               <a className="button button-primary" href="mailto:only.daman@gmail.com"><Mail size={16} /> Email me</a>
               <a className="button button-outline" href="https://www.linkedin.com/in/damanpreet-singh-chadha/" target="_blank" rel="noreferrer"><Linkedin size={16} /> LinkedIn <ArrowUpRight size={14} /></a>
