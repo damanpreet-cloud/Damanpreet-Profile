@@ -13,47 +13,76 @@ export const experience = [
     company: "Numeris",
     link: "https://www.linkedin.com/in/damanpreet-singh-chadha/",
     dates: "May 2022 – September 2026 · North York, Ontario, Canada",
-    detail: "I worked across AWS cloud platform engineering and day-to-day operations for a Canadian audience measurement organization. The AWS platform supported five engineering teams and more than 30 engineers. I collaborated with engineering and security teams across cloud governance, infrastructure automation, hybrid networking, Kubernetes platforms, security and production operations, and participated in the 24x7 on-call rotation.",
+    detail: "I worked across AWS platform engineering and day-to-day infrastructure operations. The platform supported five engineering teams and more than 30 engineers. My work covered cloud governance, Terraform automation, hybrid networking, Kubernetes, security and production support, in collaboration with engineering and security teams. I also took part in the 24x7 on-call rotation.",
     bullets: [
-      { label: "Cloud governance", text: "Designed and supported an eight-account AWS Organization with Control Tower and SCP guardrails, so every new account followed the same patterns and security rules." },
-      { label: "Infrastructure as code", text: "Built reusable Terraform modules used across development, UAT and production. Reviewed Terraform plans through GitHub pull requests, requested changes when needed and approved resubmissions. GitHub Actions workflows performed formatting, validation, planning and security scanning. Automated patching with Ansible and built golden AMIs." },
-      { label: "Secure CI/CD", text: "Replaced long-lived AWS access keys with GitHub Actions OIDC and tightly scoped IAM roles across 30+ repositories, so pipelines no longer hold permanent credentials." },
-      { label: "Kubernetes & containers", text: "Collaborated on production EKS and ECS platforms using Kubernetes, Docker and Argo CD, including private networking, autoscaling, persistent storage and GPU workloads. Built Azure AKS clusters and VNets for a data lake project." },
-      { label: "Networking", text: "Built and troubleshot hybrid connectivity between on-premises and AWS using Transit Gateway, Direct Connect, VPN, Route 53, load balancers, Network Firewall and Palo Alto." },
-      { label: "Identity", text: "Set up Entra ID single sign-on (SAML and SCIM) for AWS, Salesforce and other apps, with access controlled through Active Directory groups, and managed AWS access through IAM Identity Center." },
-      { label: "Security", text: "Worked with security teams on vulnerability management, patching and remediation, using Wiz, Darktrace, Security Hub, GuardDuty, Inspector, Config and CloudTrail to find issues and confirm they were fixed." },
-      { label: "Reliability", text: "Handled roughly 10 incidents a week and 8–10 Jira requests a day. Used Prometheus, Grafana, Splunk, Datadog and CloudWatch for monitoring and troubleshooting, investigated root causes, and maintained runbooks and operating procedures." },
-      { label: "Migration & recovery", text: "Contributed to the VMware-to-AWS modernization using Migration Hub, MGN, DMS and Elastic Disaster Recovery, and supported Veeam backups, RDS Multi-AZ and failover testing." },
-      { label: "Cost", text: "Contributed to more than $100K in cumulative savings through Savings Plans, rightsizing and lifecycle policies. Helped move a legacy FTP service to AWS Transfer Family and S3, cutting that environment's cost by about 70%." },
-      { label: "Mentoring", text: "Led bi-weekly AWS knowledge-sharing sessions, reviewed engineers' Terraform code, and kept architecture decisions and procedures documented in Confluence." }
+      { label: "AWS governance", text: "Helped design and operate an eight-account AWS Organization using Control Tower and SCP guardrails, bringing more consistency to account setup and security controls." },
+      { label: "Terraform & delivery workflows", text: "Built reusable Terraform modules for development, UAT and production. Reviewed plans through GitHub pull requests, requested changes where needed and approved updated submissions. GitHub Actions handled formatting, validation, planning and security scanning. I also automated patching with Ansible and built golden AMIs." },
+      { label: "Credential security", text: "Replaced long-lived AWS keys with GitHub Actions OIDC and scoped IAM roles across more than 30 repositories, allowing pipelines to use short-lived credentials." },
+      { label: "Container platforms", text: "Worked with the team on production EKS and ECS environments using Kubernetes, Docker and Argo CD. This included private networking, autoscaling, persistent storage and GPU workloads. I also worked on Azure AKS clusters and VNets for a data lake project." },
+      { label: "Hybrid networking", text: "Built and troubleshot connectivity between on-premises environments and AWS using Transit Gateway, Direct Connect and VPN, alongside Route 53, load balancers, Network Firewall and Palo Alto." },
+      { label: "Identity & access", text: "Set up Entra ID single sign-on using SAML and SCIM for AWS, Salesforce and other applications, with access managed through Active Directory groups. I also worked with IAM Identity Center for AWS access." },
+      { label: "Security operations", text: "Worked with security teams to investigate vulnerabilities, coordinate patching and track remediation. Tools included Wiz, Darktrace, Security Hub, GuardDuty, Inspector, Config and CloudTrail." },
+      { label: "Monitoring & production support", text: "Supported production operations, handling around 10 incidents a week and 8–10 Jira requests a day. Used Prometheus, Grafana, Splunk, Datadog and CloudWatch to investigate issues, identify root causes and keep runbooks and operating procedures current." },
+      { label: "Migration & recovery", text: "Contributed to VMware-to-AWS modernization using Migration Hub, MGN, DMS and Elastic Disaster Recovery. Also supported Veeam backups, RDS Multi-AZ and failover testing." },
+      { label: "Cost improvements", text: "Contributed to more than $100K in cumulative cloud savings through Savings Plans, rightsizing and lifecycle policies. Helped modernize a legacy FTP service with AWS Transfer Family and S3, reducing costs in that environment by about 70%." },
+      { label: "Knowledge sharing", text: "Led bi-weekly AWS knowledge-sharing sessions, reviewed Terraform changes with engineers and documented architecture decisions and operating procedures in Confluence." }
     ]
   },
   {
     role: "Information Technology Manager",
     company: "Get Your Solutions",
     dates: "January 2012 – April 2022 · Panchkula, India",
-    detail: "Led IT support and development teams, managing 11–20 people with direct reports and responsibility for DevOps and software delivery. Oversaw on-premises and cloud infrastructure, connectivity, security practices, service delivery, disaster recovery and business continuity. Coordinated software releases and infrastructure changes, capacity planning, technology lifecycle activities, IT budgets and vendors."
+    detail: "I led the IT function and managed a team of 11–20 people, including direct reports, with responsibility for IT support and DevOps/software delivery. The role combined people leadership with the practical work of keeping business systems, infrastructure and development services running.",
+    bullets: [
+      { label: "IT leadership", text: "Set priorities for IT operations and technology initiatives, coordinated support and development teams, and worked with the team to improve service quality and day-to-day efficiency." },
+      { label: "Infrastructure & connectivity", text: "Managed on-premises and cloud infrastructure, including servers, networking, connectivity and core business systems, with a focus on keeping services stable and available." },
+      { label: "Security & risk", text: "Put security practices in place, coordinated security reviews and followed up on infrastructure risks, access controls, system protection and remediation." },
+      { label: "Disaster recovery & continuity", text: "Developed and maintained backup, disaster recovery and business continuity plans to protect data and reduce disruption when services were affected." },
+      { label: "Service delivery", text: "Oversaw IT support and incident management, prioritized operational issues and coordinated technical teams to restore services and maintain availability." },
+      { label: "Releases & change", text: "Coordinated infrastructure changes, software releases and deployments with development teams and customers, making sure work was planned and communicated to limit disruption." },
+      { label: "Capacity & lifecycle", text: "Managed infrastructure capacity, maintenance, upgrades and technology refreshes, and planned improvements as business requirements changed." },
+      { label: "Budgets & vendors", text: "Managed IT budgets, assessed infrastructure needs and looked for ways to control technology spending without compromising service quality." }
+    ]
   },
   {
     role: "Network Manager",
     company: "Soft Prodigy System Solutions",
     dates: "March 2010 – January 2012 · Punjab, India",
-    detail: "Managed AWS, Rackspace and Scaler services, VMware and Hyper-V platforms, firewalls and core services such as DNS, web proxies and FTP."
+    detail: "Managed network and server operations across cloud, virtualized and on-premises environments. The role covered infrastructure availability, security, core network services and support for development systems.",
+    bullets: [
+      { label: "Cloud & virtualization", text: "Managed services across AWS, Rackspace and Scaler, and administered VMware and Hyper-V environments to make effective use of available infrastructure." },
+      { label: "Server & data centre operations", text: "Monitored and maintained production and development servers, administered Windows Server environments and supported .NET development tools." },
+      { label: "Network & email security", text: "Managed hardware and software firewalls and implemented distributed spam and antivirus solutions to protect network traffic and email services." },
+      { label: "Core services & web infrastructure", text: "Configured and maintained DNS, LAMP stacks, FTP services and web proxies to support day-to-day application and web operations." },
+      { label: "Automation & performance", text: "Used shell scripts to automate administration tasks and worked on source-code and kernel compilation when performance tuning was required." }
+    ]
   },
   {
     role: "Senior Network Administrator",
     company: "Cogniter Technologies",
     dates: "April 2009 – March 2010 · Chandigarh, India",
-    detail: "Deployed Nagios, MRTG and SNMP monitoring, configured Linux firewalls with iptables, and managed NFS, NAS, MySQL, Apache and Tomcat."
+    detail: "Supported Linux server and network operations, with responsibility for monitoring, security, storage, databases and the web services used by development teams.",
+    bullets: [
+      { label: "Monitoring & reliability", text: "Deployed and administered Nagios, MRTG, SNMP and TCPDUMP for network and server monitoring, and carried out remote Linux administration and performance tuning." },
+      { label: "Network security", text: "Configured Linux firewalls using iptables to control traffic and strengthen server security." },
+      { label: "Storage & databases", text: "Managed NIS, NFS and NAS services for shared storage, and installed and maintained MySQL databases." },
+      { label: "Web & development platforms", text: "Configured Apache with Tomcat, maintained Bugzilla and MediaWiki for development collaboration, and set up Java tools including JRE, JDK, Eclipse and NetBeans on Linux." }
+    ]
   },
   {
     role: "Network Administrator",
     company: "Conjoinix Total Solutions",
     dates: "February 2006 – April 2009 · Chandigarh, India",
-    detail: "Planned LAN and fibre infrastructure, configured Cisco routers with QoS and ACLs, implemented OpenVPN and Linux firewalls, and managed bandwidth for leased-line clients."
+    detail: "Worked on client network and systems infrastructure, including fibre-connected LANs, Cisco routing, secure remote access and wireless links. The work included infrastructure for military organization clients.",
+    bullets: [
+      { label: "Network design", text: "Planned and designed network and systems infrastructure, including fibre-connected LANs for military organizations." },
+      { label: "Routing & traffic control", text: "Configured Cisco routers with QoS, access lists and source routing to manage traffic and control network access." },
+      { label: "Remote access & firewalls", text: "Implemented SSL-based OpenVPN for secure client access and managed Linux-based firewalls for corporate customers." },
+      { label: "Wireless networking", text: "Configured point-to-multipoint wireless networks, access points and radio links using Aperto Networks and MikroTik." },
+      { label: "Bandwidth management", text: "Monitored bandwidth using MRTG on Linux and Windows, managed traffic through Cisco routers and Inventum Bandwidth Manager, and designed bandwidth management for leased-line clients." }
+    ]
   }
 ];
-
 export const projects = [
   {
     number: "01",
