@@ -236,3 +236,13 @@
 .sim-chip:hover{border-color:#63e6e2;color:#63e6e2;transform:translateY(-1px)}
 .sim-teaser-actions .button{width:100%;justify-content:center;margin-top:6px}
 @media(max-width:900px){.sim-teaser{grid-template-columns:1fr;padding:24px 20px}}
+
+
+/* ===== Resume-aligned additions ===== */
+.hero-cert{display:inline-flex;align-items:center;gap:8px;margin:22px 0 0;padding:8px 12px;border:1px solid rgba(255,209,102,.35);border-radius:8px;color:#ffd166;font:11px var(--mono);letter-spacing:.4px}
+.hero-cert svg{flex-shrink:0}
+.timeline-bullets{max-width:740px;margin:14px 0 0;padding-left:18px;color:#97a6bc;font-size:13px;line-height:1.75}
+.timeline-bullets li{margin-bottom:8px}
+.timeline-bullets strong{color:#dbe4f2;font-weight:650}
+.timeline-bullets+.timeline-link{margin-top:12px}
+@media(max-width:650px){.timeline-bullets{font-size:12px;padding-left:16px}.hero-cert{font-size:10px}}

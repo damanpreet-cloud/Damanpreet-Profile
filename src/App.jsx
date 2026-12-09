@@ -6,7 +6,7 @@ import {
   Terminal, Workflow, Zap, ChevronDown
 } from "lucide-react";
 import SimulationLab from "./components/SimulationLab.jsx";
-import { expertise, experience, projects, repos, recommendations, education, certifications, learningCredentials, architectureTraining, highlights } from "./data.js";
+import { expertise, experience, projects, repos, recommendations, education, certifications, learningCredentials, architectureTraining, languages, highlights } from "./data.js";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 22 },
@@ -210,6 +210,7 @@ function App() {
                 <i />
                 <div><strong>30+</strong><span>Engineers supported</span></div>
               </div>
+              <p className="hero-cert"><Award size={14} /> AWS Certified Solutions Architect – Professional</p>
             </motion.div>
             <motion.div className="hero-visual" initial={{ opacity: 0, scale: 0.94 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.8 }}>
               <div className="orbit orbit-one" /><div className="orbit orbit-two" />
@@ -245,15 +246,15 @@ function App() {
           <SectionTitle eyebrow="01 / ABOUT" title="Engineering depth." accent="Architectural thinking." />
           <div className="about-grid">
             <div className="about-main">
-              <p className="about-lead">I am an IT infrastructure and cloud architecture professional with <strong>18+ years of experience</strong> across enterprise networking, systems administration, hybrid infrastructure and public cloud.</p>
+              <p className="about-lead">I am an IT infrastructure and cloud architecture professional with <strong>18+ years of experience</strong> across enterprise networking, systems administration, hybrid infrastructure and public cloud, including 4+ years of hands-on AWS engineering in Canada.</p>
               <p>My career has progressed from network engineering and Linux systems administration through infrastructure leadership to cloud solution architecture. That breadth helps me connect architectural decisions to the realities of security, operations, reliability and cost.</p>
               <p>My recent work has focused on AWS foundations, Azure AKS and Entra ID, multi-account governance, private Kubernetes platforms, Terraform automation, GitHub Actions CI/CD with OIDC, cloud networking and production support for five engineering teams and 30+ engineers.</p>
-              <p>Security is part of how I build and operate platforms. I work with security teams on vulnerability management, patching and remediation, using Security Hub, GuardDuty, Inspector, CloudTrail and Athena for posture review and investigation, alongside Wiz and Darktrace findings.</p><p>For observability and incident triage, I have hands-on experience with Prometheus, Grafana, Splunk and Amazon CloudWatch.</p>
+              <p>Security is part of how I build and operate platforms. I work with security teams on vulnerability management, patching and remediation, using Security Hub, GuardDuty, Inspector, CloudTrail and Athena for posture review and investigation, alongside Wiz and Darktrace findings.</p><p>For observability and incident triage, I have hands-on experience with Prometheus, Grafana, Splunk, Datadog and Amazon CloudWatch.</p><p>I have also led people. I managed an 11–20 person IT team with direct reports and DevOps responsibility, and today I mentor engineers through Terraform code reviews, bi-weekly AWS knowledge-sharing sessions and documentation.</p>
               <div className="about-callout"><Award size={20} /><div><strong>Outcome-oriented infrastructure</strong><span>Architecture that balances resilience, security, cost and operational supportability.</span></div></div>
             </div>
             <div className="about-stats">
               <div className="stat-card"><span>PROFESSIONAL EXPERIENCE</span><strong>18<span>+</span></strong><small>Years across IT & infrastructure</small></div>
-              <div className="stat-card"><span>ENGINEERING ENABLEMENT</span><strong>5</strong><small>Engineering teams supported</small></div>
+              <div className="stat-card"><span>ENGINEERING ENABLEMENT</span><strong>30<span>+</span></strong><small>Engineers across five teams supported</small></div>
               <div className="stat-card"><span>CUMULATIVE SAVINGS</span><strong>$100K<span>+</span></strong><small>Contributed across optimization initiatives (not annual)</small></div>
             </div>
           </div>
@@ -277,7 +278,7 @@ function App() {
           <div className="timeline">
             {experience.map((item, index) => <motion.div className="timeline-item" key={item.company + item.role} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}>
               <div className="timeline-marker">{String(index + 1).padStart(2, "0")}</div>
-              <div className="timeline-content"><span className="timeline-company">{item.company}</span><h3>{item.role}</h3>{item.dates && <span className="timeline-dates">{item.dates}</span>}<p>{item.detail}</p>{item.link && <a className="repo-link timeline-link" href={item.link} target="_blank" rel="noreferrer"><Linkedin size={14} /> View on LinkedIn <ArrowUpRight size={13} /></a>}</div>
+              <div className="timeline-content"><span className="timeline-company">{item.company}</span><h3>{item.role}</h3>{item.dates && <span className="timeline-dates">{item.dates}</span>}<p>{item.detail}</p>{item.bullets && <ul className="timeline-bullets">{item.bullets.map((b) => <li key={b.label}><strong>{b.label}.</strong> {b.text}</li>)}</ul>}{item.link && <a className="repo-link timeline-link" href={item.link} target="_blank" rel="noreferrer"><Linkedin size={14} /> View on LinkedIn <ArrowUpRight size={13} /></a>}</div>
             </motion.div>)}
           </div>
         </section>
@@ -322,6 +323,7 @@ function App() {
           <CredentialGroup title="Professional certifications" note="Examinations successfully passed." items={certifications} />
           <CredentialGroup title="Cloud learning credentials" note="AWS and Google Cloud training badges. These are not certification exams." items={learningCredentials} />
           <CredentialGroup title="Architecture training" note="Training completed, not a certification." items={architectureTraining} />
+          <CredentialGroup title="Languages" items={languages} />
         </section>
 
         <section className="section section-wrap contact-section" id="contact">
@@ -334,7 +336,7 @@ function App() {
               <a className="button button-outline" href="https://www.linkedin.com/in/damanpreet-singh-chadha/" target="_blank" rel="noreferrer"><Linkedin size={16} /> LinkedIn <ArrowUpRight size={14} /></a>
               <a className="button button-outline" href="https://github.com/damanpreet-cloud" target="_blank" rel="noreferrer"><Github size={16} /> GitHub <ArrowUpRight size={14} /></a>
             </div>
-            <small className="contact-edit-note">only.daman@gmail.com · Kitchener, Ontario, Canada</small>
+            <small className="contact-edit-note">only.daman@gmail.com · Kitchener, Ontario, Canada · Canadian citizen</small>
           </div>
         </section>
       </main>

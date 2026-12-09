@@ -1,10 +1,10 @@
 export const expertise = [
-  { group: "Cloud platforms", items: ["Amazon Web Services", "Microsoft Azure (Entra ID, AKS, VNets)", "Google Cloud", "Hybrid cloud"] },
-  { group: "Infrastructure & networking", items: ["VPC & network architecture", "Transit Gateway", "Direct Connect & VPN", "DNS, load balancing", "Palo Alto (Panorama), Cisco & WAF", "Windows & Linux"] },
-  { group: "Automation & platforms", items: ["Terraform / IaC (fmt, validate, plan)", "Kubernetes, EKS, ECS, AKS, GKE", "Docker", "GitHub Actions & CI/CD", "OIDC, AWS STS & IAM roles", "Argo CD", "Python, Bash, Ansible & PowerShell"] },
-  { group: "Security, observability & operations", items: ["IAM & least privilege", "Cloud governance", "KMS & Secrets Manager", "GuardDuty, Security Hub & Inspector", "Wiz & Darktrace", "Vulnerability management & patching", "CloudTrail & Athena investigation", "Prometheus & Grafana", "Splunk & Amazon CloudWatch", "Incident response & operational monitoring", "FinOps"] },
+  { group: "Cloud platforms", items: ["Amazon Web Services", "Microsoft Azure (Landing Zones, AKS, VNets, Entra ID)", "Google Cloud (GKE, Shared VPC)", "Hybrid cloud", "Amazon Bedrock guardrails"] },
+  { group: "Infrastructure & networking", items: ["VPC & network architecture", "Transit Gateway", "Direct Connect & Site-to-Site VPN", "PrivateLink & VPC endpoints", "DNS, load balancing", "Palo Alto (Panorama), Cisco & WAF", "Windows & Linux"] },
+  { group: "Automation & platforms", items: ["Terraform / IaC (fmt, validate, plan)", "Kubernetes, EKS, ECS, AKS, GKE", "Docker", "GitHub Actions & CI/CD", "OIDC, AWS STS & IAM roles", "Argo CD", "Python, Bash, Ansible & PowerShell", "Golden AMIs & patch automation"] },
+  { group: "Security, observability & operations", items: ["IAM & least privilege", "Cloud governance", "KMS & Secrets Manager", "GuardDuty, Security Hub & Inspector", "Wiz & Darktrace", "Vulnerability management & patching", "CloudTrail & Athena investigation", "Prometheus & Grafana", "Splunk & Amazon CloudWatch", "Datadog", "AWS Config", "Incident response & operational monitoring", "FinOps"] },
   { group: "Identity & endpoint", items: ["Entra ID SSO (SAML, SCIM)", "Active Directory", "Group Policy", "ADFS", "Intune", "SCCM & WSUS", "Microsoft 365"] },
-  { group: "Resilience & recovery", items: ["AWS Elastic Disaster Recovery", "Veeam", "Multi-AZ failover testing", "Backup & recovery planning", "Runbooks", "Post-incident reviews"] }
+  { group: "Resilience & recovery", items: ["AWS Elastic Disaster Recovery", "Veeam", "Multi-AZ failover testing", "RTO / RPO planning", "Migration tooling (MGN, DMS, Migration Hub)", "Backup & recovery planning", "Runbooks", "Post-incident reviews"] }
 ];
 
 export const experience = [
@@ -13,13 +13,26 @@ export const experience = [
     company: "Numeris",
     link: "https://www.linkedin.com/in/damanpreet-singh-chadha/",
     dates: "May 2022 – September 2026 · North York, Ontario, Canada",
-    detail: "Designed and supported an eight-account AWS Organization using Control Tower and SCP guardrails. Built reusable Terraform modules across development, UAT and production, reviewing Terraform plans through GitHub pull requests and using workflows for fmt, validate, plan and security checks. Replaced long-lived AWS credentials with GitHub Actions OIDC and scoped IAM roles across 30+ repositories. Supported private EKS and ECS platforms, Kubernetes workloads and Argo CD; built Azure AKS clusters and VNets for a data lake project; and implemented Entra ID SSO for AWS, Salesforce and other applications. Worked with security teams on vulnerability management, patching and remediation using Wiz, Darktrace, Security Hub, GuardDuty and Inspector. Provided production support and 24x7 on-call coverage for five engineering teams and 30+ engineers."
+    detail: "I ran cloud platform engineering and day-to-day operations for a Canadian audience measurement organization. The AWS platform served five engineering teams and more than 30 engineers, and I was part of the 24x7 on-call rotation.",
+    bullets: [
+      { label: "Cloud governance", text: "Designed and supported an eight-account AWS Organization with Control Tower and SCP guardrails, so every new account followed the same patterns and security rules." },
+      { label: "Infrastructure as code", text: "Wrote reusable Terraform modules used across development, UAT and production. Reviewed Terraform plans in GitHub pull requests, asked for fixes when a change looked risky, and approved it before GitHub Actions deployed it. Automated patching with Ansible and built golden AMIs." },
+      { label: "Secure CI/CD", text: "Replaced long-lived AWS access keys with GitHub Actions OIDC and tightly scoped IAM roles across 30+ repositories, so pipelines no longer hold permanent credentials." },
+      { label: "Kubernetes & containers", text: "Supported production EKS and ECS with Kubernetes, Docker and Argo CD, including private networking, autoscaling, persistent storage and GPU workloads. Built Azure AKS clusters and VNets for a data lake project." },
+      { label: "Networking", text: "Built and troubleshot hybrid connectivity between on-premises and AWS using Transit Gateway, Direct Connect, VPN, Route 53, load balancers, Network Firewall and Palo Alto." },
+      { label: "Identity", text: "Set up Entra ID single sign-on (SAML and SCIM) for AWS, Salesforce and other apps, with access controlled through Active Directory groups, and managed AWS access through IAM Identity Center." },
+      { label: "Security", text: "Worked with security teams on vulnerability management, patching and remediation, using Wiz, Darktrace, Security Hub, GuardDuty, Inspector, Config and CloudTrail to find issues and confirm they were fixed." },
+      { label: "Reliability", text: "Handled roughly 10 incidents a week and 8–10 Jira requests a day. Monitored with Datadog, CloudWatch, Grafana and Athena, tracked down root causes, and wrote runbooks and operating procedures for the team." },
+      { label: "Migration & recovery", text: "Contributed to the VMware-to-AWS modernization using Migration Hub, MGN, DMS and Elastic Disaster Recovery, and supported Veeam backups, RDS Multi-AZ and failover testing." },
+      { label: "Cost", text: "Contributed to more than $100K in cumulative savings through Savings Plans, rightsizing and lifecycle policies. Helped move a legacy FTP service to AWS Transfer Family and S3, cutting that environment's cost by about 70%." },
+      { label: "Mentoring", text: "Led bi-weekly AWS knowledge-sharing sessions, reviewed engineers' Terraform code, and kept architecture decisions and procedures documented in Confluence." }
+    ]
   },
   {
     role: "Information Technology Manager",
     company: "Get Your Solutions",
     dates: "January 2012 – April 2022 · Panchkula, India",
-    detail: "Led IT support and development teams, managed on-premises and cloud infrastructure, established cybersecurity protocols and security audits, and delivered disaster recovery, business continuity and IT budget management."
+    detail: "Led the IT support and development teams, managing 11–20 people with direct reports and responsibility for DevOps and software delivery. Looked after on-premises and cloud infrastructure, cybersecurity controls, audits, disaster recovery and business continuity, along with IT budgets, capacity planning and vendor coordination."
   },
   {
     role: "Network Manager",
@@ -79,7 +92,7 @@ export const projects = [
     number: "03",
     title: "Private Kubernetes platform",
     category: "EKS • Terraform • GitOps",
-    summary: "Worked on private EKS and ECS environments, reusable Terraform modules across 3 environments, Argo CD delivery, workload autoscaling and supporting network and storage integrations.",
+    summary: "Worked on private EKS and ECS platforms with reusable Terraform modules across three environments, Argo CD for deployments, autoscaling, persistent storage and GPU workloads. Terraform changes were reviewed as pull requests before they were deployed.",
     outcome: "Repeatable platform foundations for engineering teams and controlled workload delivery.",
     caseStudy: [
       { label: "Problem", text: "Engineering teams needed repeatable, controlled foundations for running workloads on Kubernetes." },
@@ -111,9 +124,9 @@ export const projects = [
     number: "05",
     title: "Hybrid infrastructure modernization",
     category: "Migration • Networking",
-    summary: "Contributed to on-premises VMware-to-AWS modernization, including infrastructure planning, connectivity, network design and Terraform-based provisioning.",
+    summary: "Contributed to the VMware-to-AWS modernization using Migration Hub, MGN, DMS and Elastic Disaster Recovery, including connectivity, network design and Terraform-based provisioning.",
     outcome: "A structured path from legacy infrastructure toward cloud-managed services.",
-    tags: ["VMware", "AWS", "Terraform", "Hybrid networking"]
+    tags: ["VMware", "AWS MGN", "Migration Hub", "DMS", "Terraform"]
   },
   {
     number: "06",
@@ -163,6 +176,38 @@ export const projects = [
     ],
     tags: ["Azure AKS", "VNets", "Entra ID", "Azure RBAC", "Terraform"],
     repo: "azure-aks-vnet-terraform"
+  },
+  {
+    number: "11",
+    title: "Hybrid network connectivity",
+    category: "Networking • AWS • Security",
+    summary: "Designed and implemented AWS Transit Gateway networking and supported Direct Connect, Site-to-Site VPN, Route 53, load balancers, Nginx, AWS Network Firewall and Palo Alto for secure connectivity between on-premises and AWS.",
+    outcome: "Secure, predictable routing between on-premises and cloud workloads, and a clear path for troubleshooting when something breaks.",
+    tags: ["Transit Gateway", "Direct Connect", "VPN", "Network Firewall", "Palo Alto"]
+  },
+  {
+    number: "12",
+    title: "Secure Amazon Bedrock foundation",
+    category: "Generative AI • Security • AWS",
+    summary: "Contributed to the secure foundation for Amazon Bedrock, helping define and put in place the private networking and guardrail controls for generative-AI workloads.",
+    outcome: "A governed starting point for teams adopting generative AI on AWS.",
+    tags: ["Amazon Bedrock", "Guardrails", "Private networking", "IAM"]
+  },
+  {
+    number: "13",
+    title: "Production operations & incident response",
+    category: "SRE • Observability • On-call",
+    summary: "Supported 24x7 production operations for five engineering teams, handling roughly 10 incidents a week with monitoring in Datadog, CloudWatch, Grafana and Athena, root-cause analysis and written runbooks.",
+    outcome: "Incidents handled consistently, with each fix written down for the next time.",
+    tags: ["Datadog", "CloudWatch", "Grafana", "Athena", "Runbooks"]
+  },
+  {
+    number: "14",
+    title: "Standards, mentoring & documentation",
+    category: "Architecture • Enablement • Leadership",
+    summary: "Wrote architecture standards, decision records and runbooks, reviewed engineers' Terraform code, and led bi-weekly AWS knowledge-sharing sessions for the engineering teams.",
+    outcome: "Shared practices across five teams, so knowledge does not sit with one person.",
+    tags: ["Architecture standards", "Decision records", "Confluence", "Mentoring"]
   }
 ];
 
@@ -200,6 +245,11 @@ export const learningCredentials = [
   { title: "Connecting Cloud Networks with NCC", detail: "Google Cloud learning credential", year: "Learning",url: "https://www.credly.com/badges/77f4c717-0604-4311-a819-312537b45d57/" }
 ];
 
+export const languages = [
+  { title: "English", detail: "Full professional proficiency", year: "" },
+  { title: "Punjabi and Hindi", detail: "Native", year: "" }
+];
+
 export const architectureTraining = [
   { title: "TOGAF Foundation and Practitioner", detail: "Training completed.", year: "Training" }
 ];
@@ -207,9 +257,9 @@ export const architectureTraining = [
 // Keep this list short: recruiters rarely wait for a long ticker to loop.
 // The $100K+ figure is cumulative across initiatives (not annual); keep it conservative until a breakdown is documented.
 export const highlights = [
-  { tag: "EXPERIENCE", text: "18+ years in IT", href: "#experience" },
+  { tag: "EXPERIENCE", text: "18+ years in IT, including 4+ years of AWS engineering in Canada", href: "#experience" },
   { tag: "CERTIFIED", text: "AWS Solutions Architect – Professional and AWS Serverless Demonstrated", href: "#education" },
-  { tag: "AWS", text: "AWS infrastructure in Canada since 2022", href: "#experience" },
+  { tag: "RELIABILITY", text: "24x7 on-call for five teams: incident response, root cause analysis and runbooks", href: "#experience" },
   { tag: "GOVERNANCE", text: "Multi-account AWS governance with Control Tower and SCPs", href: "#projects" },
   { tag: "PLATFORM", text: "Terraform, private EKS and GitOps platforms", href: "#projects" },
   { tag: "AZURE", text: "Azure AKS, VNets and Entra ID SSO alongside AWS", href: "#projects" },
