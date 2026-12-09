@@ -13,16 +13,16 @@ export const experience = [
     company: "Numeris",
     link: "https://www.linkedin.com/in/damanpreet-singh-chadha/",
     dates: "May 2022 – September 2026 · North York, Ontario, Canada",
-    detail: "I ran cloud platform engineering and day-to-day operations for a Canadian audience measurement organization. The AWS platform served five engineering teams and more than 30 engineers, and I was part of the 24x7 on-call rotation.",
+    detail: "I worked across AWS cloud platform engineering and day-to-day operations for a Canadian audience measurement organization. The AWS platform supported five engineering teams and more than 30 engineers. I collaborated with engineering and security teams across cloud governance, infrastructure automation, hybrid networking, Kubernetes platforms, security and production operations, and participated in the 24x7 on-call rotation.",
     bullets: [
       { label: "Cloud governance", text: "Designed and supported an eight-account AWS Organization with Control Tower and SCP guardrails, so every new account followed the same patterns and security rules." },
-      { label: "Infrastructure as code", text: "Wrote reusable Terraform modules used across development, UAT and production. Reviewed Terraform plans in GitHub pull requests, asked for fixes when a change looked risky, and approved it before GitHub Actions deployed it. Automated patching with Ansible and built golden AMIs." },
+      { label: "Infrastructure as code", text: "Built reusable Terraform modules used across development, UAT and production. Reviewed Terraform plans through GitHub pull requests, requested changes when needed and approved resubmissions. GitHub Actions workflows performed formatting, validation, planning and security scanning. Automated patching with Ansible and built golden AMIs." },
       { label: "Secure CI/CD", text: "Replaced long-lived AWS access keys with GitHub Actions OIDC and tightly scoped IAM roles across 30+ repositories, so pipelines no longer hold permanent credentials." },
-      { label: "Kubernetes & containers", text: "Supported production EKS and ECS with Kubernetes, Docker and Argo CD, including private networking, autoscaling, persistent storage and GPU workloads. Built Azure AKS clusters and VNets for a data lake project." },
+      { label: "Kubernetes & containers", text: "Collaborated on production EKS and ECS platforms using Kubernetes, Docker and Argo CD, including private networking, autoscaling, persistent storage and GPU workloads. Built Azure AKS clusters and VNets for a data lake project." },
       { label: "Networking", text: "Built and troubleshot hybrid connectivity between on-premises and AWS using Transit Gateway, Direct Connect, VPN, Route 53, load balancers, Network Firewall and Palo Alto." },
       { label: "Identity", text: "Set up Entra ID single sign-on (SAML and SCIM) for AWS, Salesforce and other apps, with access controlled through Active Directory groups, and managed AWS access through IAM Identity Center." },
       { label: "Security", text: "Worked with security teams on vulnerability management, patching and remediation, using Wiz, Darktrace, Security Hub, GuardDuty, Inspector, Config and CloudTrail to find issues and confirm they were fixed." },
-      { label: "Reliability", text: "Handled roughly 10 incidents a week and 8–10 Jira requests a day. Monitored with Datadog, CloudWatch, Grafana and Athena, tracked down root causes, and wrote runbooks and operating procedures for the team." },
+      { label: "Reliability", text: "Handled roughly 10 incidents a week and 8–10 Jira requests a day. Used Prometheus, Grafana, Splunk, Datadog and CloudWatch for monitoring and troubleshooting, investigated root causes, and maintained runbooks and operating procedures." },
       { label: "Migration & recovery", text: "Contributed to the VMware-to-AWS modernization using Migration Hub, MGN, DMS and Elastic Disaster Recovery, and supported Veeam backups, RDS Multi-AZ and failover testing." },
       { label: "Cost", text: "Contributed to more than $100K in cumulative savings through Savings Plans, rightsizing and lifecycle policies. Helped move a legacy FTP service to AWS Transfer Family and S3, cutting that environment's cost by about 70%." },
       { label: "Mentoring", text: "Led bi-weekly AWS knowledge-sharing sessions, reviewed engineers' Terraform code, and kept architecture decisions and procedures documented in Confluence." }
@@ -32,7 +32,7 @@ export const experience = [
     role: "Information Technology Manager",
     company: "Get Your Solutions",
     dates: "January 2012 – April 2022 · Panchkula, India",
-    detail: "Led the IT support and development teams, managing 11–20 people with direct reports and responsibility for DevOps and software delivery. Looked after on-premises and cloud infrastructure, cybersecurity controls, audits, disaster recovery and business continuity, along with IT budgets, capacity planning and vendor coordination."
+    detail: "Led IT support and development teams, managing 11–20 people with direct reports and responsibility for DevOps and software delivery. Oversaw on-premises and cloud infrastructure, connectivity, security practices, service delivery, disaster recovery and business continuity. Coordinated software releases and infrastructure changes, capacity planning, technology lifecycle activities, IT budgets and vendors."
   },
   {
     role: "Network Manager",
@@ -57,23 +57,6 @@ export const experience = [
 export const projects = [
   {
     number: "01",
-    title: "Secure SFTP modernization",
-    category: "AWS • Storage • Cost optimization",
-    summary: "Contributed to modernizing a legacy FTP migration toward AWS Transfer Family and S3, using vendor-isolated prefixes, IAM roles and lifecycle controls.",
-    outcome: "About a 70% cost reduction in that environment, with less server patching and maintenance overhead.",
-    caseStudy: [
-      { label: "Problem", text: "A legacy EC2-based FTP/FTPS/SFTP pattern that required ongoing server patching and maintenance." },
-      { label: "Architecture", text: "AWS Transfer Family in front of Amazon S3, with IAM roles for access and S3 lifecycle policies for retention." },
-      { label: "Security", text: "Vendor-isolated S3 prefixes and controlled, role-based access so each vendor reaches only its own data." },
-      { label: "Operations", text: "Removed the self-managed servers, which reduced patching and routine maintenance overhead." },
-      { label: "Financial impact", text: "About a 70% cost reduction in that environment." },
-      // Optional: add verified monthly before and after figures to the line above.
-      { label: "My contribution", text: "Contributed to the migration and its ongoing operational support." }
-    ],
-    tags: ["AWS Transfer Family", "Amazon S3", "IAM", "Lifecycle policies"]
-  },
-  {
-    number: "02",
     title: "Multi-account AWS governance",
     category: "AWS Organizations • Security",
     summary: "Designed and supported an eight-account AWS Organization using Control Tower, Organizations and Service Control Policies, with shared governance and account-level guardrails.",
@@ -87,6 +70,22 @@ export const projects = [
     ],
     tags: ["Control Tower", "Organizations", "SCPs", "IAM Identity Center"],
     repo: "aws-landing-zone-terraform"
+  },
+  {
+    number: "02",
+    title: "GitHub Actions with AWS OIDC",
+    category: "CI/CD • IAM • Security",
+    summary: "Implemented federated GitHub Actions authentication using OIDC and scoped IAM roles, replacing long-lived AWS credentials across 30+ repositories.",
+    outcome: "Reduced credential-management risk and improved least-privilege CI/CD access.",
+    caseStudy: [
+      { label: "Problem", text: "CI/CD pipelines relied on long-lived AWS credentials stored in repositories, which are hard to rotate and audit." },
+      { label: "Architecture", text: "GitHub Actions requests an OIDC token and assumes a scoped IAM role through AWS STS, with trust policies tied to the calling repository and branch." },
+      { label: "Security", text: "No stored AWS keys, short-lived credentials and least-privilege roles per pipeline." },
+      { label: "Operations", text: "Rolled out across 30+ repositories, removing the need to rotate stored secrets." },
+      { label: "My contribution", text: "Implemented the federation pattern and the roles across the repositories." }
+    ],
+    tags: ["GitHub Actions", "OIDC", "IAM", "CI/CD"],
+    repo: "github-actions-oidc-aws"
   },
   {
     number: "03",
@@ -106,22 +105,39 @@ export const projects = [
   },
   {
     number: "04",
-    title: "GitHub Actions with AWS OIDC",
-    category: "CI/CD • IAM • Security",
-    summary: "Implemented federated GitHub Actions authentication using OIDC and scoped IAM roles, replacing long-lived AWS credentials across 30+ repositories.",
-    outcome: "Reduced credential-management risk and improved least-privilege CI/CD access.",
-    caseStudy: [
-      { label: "Problem", text: "CI/CD pipelines relied on long-lived AWS credentials stored in repositories, which are hard to rotate and audit." },
-      { label: "Architecture", text: "GitHub Actions requests an OIDC token and assumes a scoped IAM role through AWS STS, with trust policies tied to the calling repository and branch." },
-      { label: "Security", text: "No stored AWS keys, short-lived credentials and least-privilege roles per pipeline." },
-      { label: "Operations", text: "Rolled out across 30+ repositories, removing the need to rotate stored secrets." },
-      { label: "My contribution", text: "Implemented the federation pattern and the roles across the repositories." }
-    ],
-    tags: ["GitHub Actions", "OIDC", "IAM", "CI/CD"],
-    repo: "github-actions-oidc-aws"
+    title: "Hybrid network connectivity",
+    category: "Networking • AWS • Security",
+    summary: "Designed and implemented AWS Transit Gateway networking and supported Direct Connect, Site-to-Site VPN, Route 53, load balancers, Nginx, AWS Network Firewall and Palo Alto for secure connectivity between on-premises and AWS.",
+    outcome: "Secure, predictable routing between on-premises and cloud workloads, and a clear path for troubleshooting when something breaks.",
+    tags: ["Transit Gateway", "Direct Connect", "VPN", "Network Firewall", "Palo Alto"]
   },
   {
     number: "05",
+    title: "Secure SFTP modernization",
+    category: "AWS • Storage • Cost optimization",
+    summary: "Contributed to modernizing a legacy EC2-based FTP/FTPS/SFTP service with AWS Transfer Family and S3, using vendor-isolated prefixes, IAM roles and lifecycle controls.",
+    outcome: "About a 70% cost reduction in that environment, with less server patching and maintenance overhead.",
+    caseStudy: [
+      { label: "Problem", text: "A legacy EC2-based FTP/FTPS/SFTP pattern that required ongoing server patching and maintenance." },
+      { label: "Architecture", text: "AWS Transfer Family in front of Amazon S3, with IAM roles for access and S3 lifecycle policies for retention." },
+      { label: "Security", text: "Vendor-isolated S3 prefixes and controlled, role-based access so each vendor reaches only its own data." },
+      { label: "Operations", text: "Removed the self-managed servers, which reduced patching and routine maintenance overhead." },
+      { label: "Financial impact", text: "About a 70% cost reduction in that environment." },
+      // Optional: add verified monthly before and after figures to the line above.
+      { label: "My contribution", text: "Contributed to the migration and its ongoing operational support." }
+    ],
+    tags: ["AWS Transfer Family", "Amazon S3", "IAM", "Lifecycle policies"]
+  },
+  {
+    number: "06",
+    title: "Vulnerability management & security posture",
+    category: "Security • AWS • Operations",
+    summary: "Worked with security teams on vulnerability management and remediation across AWS, Windows and Linux, using Wiz, Darktrace, Security Hub, GuardDuty, Inspector, Config, CloudTrail and Athena for posture review and investigation, and coordinating patching with engineering owners.",
+    outcome: "Security findings that are prioritized, assigned, fixed and verified instead of sitting in a queue.",
+    tags: ["Wiz", "Darktrace", "Security Hub", "GuardDuty", "Inspector", "Athena"]
+  },
+  {
+    number: "07",
     title: "Hybrid infrastructure modernization",
     category: "Migration • Networking",
     summary: "Contributed to the VMware-to-AWS modernization using Migration Hub, MGN, DMS and Elastic Disaster Recovery, including connectivity, network design and Terraform-based provisioning.",
@@ -129,7 +145,7 @@ export const projects = [
     tags: ["VMware", "AWS MGN", "Migration Hub", "DMS", "Terraform"]
   },
   {
-    number: "06",
+    number: "08",
     title: "Resilient data platform foundations",
     category: "Data • Availability • Operations",
     summary: "Supported data platform components including Kafka, RDS Multi-AZ, backups, DMS and managed storage integrations, with attention to recovery and operational support.",
@@ -137,7 +153,7 @@ export const projects = [
     tags: ["Amazon RDS", "Kafka", "DMS", "Elastic Disaster Recovery"]
   },
   {
-    number: "07",
+    number: "09",
     title: "Disaster recovery & resilience",
     category: "Resilience • Backup • Operations",
     summary: "Supported AWS Elastic Disaster Recovery, Veeam backups and recovery planning, and validated Multi-AZ failover through regular resilience testing, with post-incident reviews feeding back into runbooks.",
@@ -146,7 +162,7 @@ export const projects = [
     repo: "aws-dr-resilience-toolkit"
   },
   {
-    number: "08",
+    number: "10",
     title: "Hybrid identity & endpoint management",
     category: "Identity • Microsoft • Security",
     summary: "Built Entra ID enterprise-application SSO (SAML, SCIM) for AWS, Salesforce and other applications with access managed through AD groups, and supported Active Directory, Group Policy, ADFS, Intune, SCCM and WSUS.",
@@ -154,15 +170,7 @@ export const projects = [
     tags: ["Entra ID", "ADFS", "Intune", "SCCM", "WSUS"]
   },
   {
-    number: "09",
-    title: "Vulnerability management & security posture",
-    category: "Security • AWS • Operations",
-    summary: "Worked with security teams on vulnerability management and remediation across AWS, Windows and Linux, using Wiz, Darktrace, Security Hub, GuardDuty, Inspector, Config, CloudTrail and Athena for posture review and investigation, and coordinating patching with engineering owners.",
-    outcome: "Security findings that are prioritized, assigned, fixed and verified instead of sitting in a queue.",
-    tags: ["Wiz", "Darktrace", "Security Hub", "GuardDuty", "Inspector", "Athena"]
-  },
-  {
-    number: "10",
+    number: "11",
     title: "Azure AKS & Entra ID access",
     category: "Azure • AKS • Identity",
     summary: "Built Azure Kubernetes Service (AKS) clusters and VNets for a data lake project, alongside Entra ID enterprise-application SSO with access managed through AD groups.",
@@ -178,14 +186,6 @@ export const projects = [
     repo: "azure-aks-vnet-terraform"
   },
   {
-    number: "11",
-    title: "Hybrid network connectivity",
-    category: "Networking • AWS • Security",
-    summary: "Designed and implemented AWS Transit Gateway networking and supported Direct Connect, Site-to-Site VPN, Route 53, load balancers, Nginx, AWS Network Firewall and Palo Alto for secure connectivity between on-premises and AWS.",
-    outcome: "Secure, predictable routing between on-premises and cloud workloads, and a clear path for troubleshooting when something breaks.",
-    tags: ["Transit Gateway", "Direct Connect", "VPN", "Network Firewall", "Palo Alto"]
-  },
-  {
     number: "12",
     title: "Secure Amazon Bedrock foundation",
     category: "Generative AI • Security • AWS",
@@ -197,7 +197,7 @@ export const projects = [
     number: "13",
     title: "Production operations & incident response",
     category: "SRE • Observability • On-call",
-    summary: "Supported 24x7 production operations for five engineering teams, handling roughly 10 incidents a week with monitoring in Datadog, CloudWatch, Grafana and Athena, root-cause analysis and written runbooks.",
+    summary: "Supported 24x7 production operations for five engineering teams, handling roughly 10 incidents a week with Prometheus, Grafana, Splunk, Datadog and CloudWatch for monitoring, root-cause analysis and written runbooks.",
     outcome: "Incidents handled consistently, with each fix written down for the next time.",
     tags: ["Datadog", "CloudWatch", "Grafana", "Athena", "Runbooks"]
   },
@@ -205,12 +205,11 @@ export const projects = [
     number: "14",
     title: "Standards, mentoring & documentation",
     category: "Architecture • Enablement • Leadership",
-    summary: "Wrote architecture standards, decision records and runbooks, reviewed engineers' Terraform code, and led bi-weekly AWS knowledge-sharing sessions for the engineering teams.",
+    summary: "Contributed to architecture standards, decision records and runbooks, reviewed engineers' Terraform code, and led bi-weekly AWS knowledge-sharing sessions for the engineering teams.",
     outcome: "Shared practices across five teams, so knowledge does not sit with one person.",
     tags: ["Architecture standards", "Decision records", "Confluence", "Mentoring"]
   }
 ];
-
 export const repos = [
   { name: "aws-landing-zone-terraform", summary: "Multi-account AWS Organization with OUs, SCP guardrails, organization CloudTrail and delegated security services.", tags: ["Terraform", "SCPs", "CloudTrail"] },
   { name: "github-actions-oidc-aws", summary: "Keyless GitHub Actions deployments with least-privilege roles and short-lived credentials.", tags: ["OIDC", "IAM", "GitHub Actions"] },
