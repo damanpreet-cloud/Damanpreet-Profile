@@ -10,16 +10,17 @@ export const expertise = [
 export const experience = [
   {
     role: "Network and System Admin",
-    scope: "Functional scope: AWS Cloud Architecture, Platform Engineering & Infrastructure Operations",
+    scope: "Functional scope: AWS Cloud Architecture | Senior Cloud & Platform Engineering | Infrastructure Automation & Security",
     company: "Numeris",
     link: "https://www.linkedin.com/in/damanpreet-singh-chadha/",
     dates: "May 2022 – September 2026 · North York, Ontario, Canada",
     detail: "I worked across AWS platform engineering and day-to-day infrastructure operations. The platform supported five engineering teams and more than 30 engineers. My work covered cloud governance, Terraform automation, hybrid networking, Kubernetes, security and production support, in collaboration with engineering and security teams. I also took part in the 24x7 on-call rotation.",
     bullets: [
       { label: "AWS governance", text: "Helped design and operate an eight-account AWS Organization using Control Tower and SCP guardrails, bringing more consistency to account setup and security controls." },
-      { label: "Terraform & delivery workflows", text: "Built reusable Terraform modules for development, UAT and production. Reviewed plans through GitHub pull requests, requested changes where needed and approved updated submissions. GitHub Actions handled formatting, validation, planning and security scanning. I also automated patching with Ansible and built golden AMIs." },
+      { label: "Architecture design & review", text: "Created infrastructure designs for engineering requirements, assessed technical options, recommended changes to improve security, reliability, scalability and operations, and implemented approved designs in line with business decisions." },
+      { label: "Terraform & delivery workflows", text: "Built reusable Terraform modules for development, UAT and production, managing remote state in Amazon S3 with DynamoDB state locking and clear environment separation. Reviewed Terraform plans through GitHub pull requests, requested changes where needed and approved updated submissions. GitHub Actions handled formatting, validation, planning and security scanning. I also automated patching with Ansible and built golden AMIs." },
       { label: "Credential security", text: "Replaced long-lived AWS keys with GitHub Actions OIDC and scoped IAM roles across more than 30 repositories, allowing pipelines to use short-lived credentials." },
-      { label: "Container platforms", text: "Worked with the team on production EKS and ECS environments using Kubernetes, Docker and Argo CD. This included private networking, autoscaling, persistent storage and GPU workloads. I also worked on Azure AKS clusters and VNets for a data lake project." },
+      { label: "Container platforms", text: "Supported production EKS and ECS environments using Kubernetes, Docker and Argo CD, including private networking, autoscaling, persistent storage and GPU workloads. Personally troubleshot production Kubernetes issues with kubectl, investigated pod failures and node pressure, and diagnosed deployment problems. I also worked on Azure AKS clusters and VNets for a data lake project." },
       { label: "Hybrid networking", text: "Built and troubleshot connectivity between on-premises environments and AWS using Transit Gateway, Direct Connect and VPN, alongside Route 53, load balancers, Network Firewall and Palo Alto." },
       { label: "Identity & access", text: "Set up Entra ID single sign-on using SAML and SCIM for AWS, Salesforce and other applications, with access managed through Active Directory groups. I also worked with IAM Identity Center for AWS access." },
       { label: "Security operations", text: "Worked with security teams to investigate vulnerabilities, coordinate patching and track remediation. Tools included Wiz, Darktrace, Security Hub, GuardDuty, Inspector, Config and CloudTrail." },
