@@ -41,7 +41,7 @@
 .edu-list small{color:#7f90a8;font:11px var(--mono);white-space:nowrap}
 @media(max-width:900px){.repo-grid,.quote-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:650px){.repo-grid,.quote-grid{grid-template-columns:1fr}.edu-list li{flex-direction:column;align-items:flex-start;gap:6px}}
-.timeline-dates{display:block;color:#7f90a8;font:11px var(--mono);margin:2px 0 7px}.timeline-scope{display:block;color:#9eabc0;font-size:11px;line-height:1.6;margin:0 0 11px;padding-left:10px;border-left:2px solid rgba(99,230,226,.35)}
+.timeline-dates{display:block;color:#7f90a8;font:11px var(--mono);margin:2px 0 7px}.timeline-scope{display:block;color:#9eabc0;font-size:11px;line-height:1.6;margin:0 0 11px;padding-left:10px;border-left:2px solid rgba(99,230,226,.35)}.timeline-scope strong{font-weight:800;color:#dbe4f2}
 
 
 /* ===== Highlights ticker (breaking-news style) ===== */
