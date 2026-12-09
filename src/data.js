@@ -9,7 +9,7 @@ export const expertise = [
 
 export const experience = [
   {
-    role: "Solution Architect",
+    role: "Network and System Admin",
     company: "Numeris",
     link: "https://www.linkedin.com/in/damanpreet-singh-chadha/",
     dates: "May 2022 – September 2026 · North York, Ontario, Canada",
