@@ -285,7 +285,7 @@ export const architectureTraining = [
 // Keep this list short: recruiters rarely wait for a long ticker to loop.
 // The $100K+ figure is cumulative across initiatives (not annual); keep it conservative until a breakdown is documented.
 export const highlights = [
-  { tag: "EXPERIENCE", text: "18+ years in IT, including 4+ years of AWS engineering in Canada", href: "#experience" },
+  { tag: "EXPERIENCE", text: "20+ years in IT, including 4+ years of AWS engineering in Canada", href: "#experience" },
   { tag: "CERTIFIED", text: "AWS Solutions Architect – Professional and AWS Serverless Demonstrated", href: "#education" },
   { tag: "RELIABILITY", text: "24x7 on-call for five teams: incident response, root cause analysis and runbooks", href: "#experience" },
   { tag: "GOVERNANCE", text: "Multi-account AWS governance with Control Tower and SCPs", href: "#projects" },
