@@ -1,19 +1,19 @@
 export const expertise = [
   { group: "Cloud platforms", items: ["Amazon Web Services", "Microsoft Azure (Entra ID, AKS, VNets)", "Google Cloud", "Hybrid cloud"] },
   { group: "Infrastructure & networking", items: ["VPC & network architecture", "Transit Gateway", "Direct Connect & VPN", "DNS, load balancing", "Palo Alto (Panorama), Cisco & WAF", "Windows & Linux"] },
-  { group: "Automation & platforms", items: ["Terraform / IaC", "Kubernetes, EKS, ECS, AKS, GKE", "Docker", "GitHub Actions", "Argo CD", "Ansible & PowerShell"] },
-  { group: "Security & operations", items: ["IAM & least privilege", "Cloud governance", "KMS & Secrets Manager", "GuardDuty, Security Hub & Inspector", "Wiz & Darktrace", "Vulnerability management & patching", "CloudTrail & Athena investigation", "Monitoring & incident response", "FinOps"] },
+  { group: "Automation & platforms", items: ["Terraform / IaC (fmt, validate, plan)", "Kubernetes, EKS, ECS, AKS, GKE", "Docker", "GitHub Actions & CI/CD", "OIDC, AWS STS & IAM roles", "Argo CD", "Python, Bash, Ansible & PowerShell"] },
+  { group: "Security, observability & operations", items: ["IAM & least privilege", "Cloud governance", "KMS & Secrets Manager", "GuardDuty, Security Hub & Inspector", "Wiz & Darktrace", "Vulnerability management & patching", "CloudTrail & Athena investigation", "Prometheus & Grafana", "Splunk & Amazon CloudWatch", "Incident response & operational monitoring", "FinOps"] },
   { group: "Identity & endpoint", items: ["Entra ID SSO (SAML, SCIM)", "Active Directory", "Group Policy", "ADFS", "Intune", "SCCM & WSUS", "Microsoft 365"] },
   { group: "Resilience & recovery", items: ["AWS Elastic Disaster Recovery", "Veeam", "Multi-AZ failover testing", "Backup & recovery planning", "Runbooks", "Post-incident reviews"] }
 ];
 
 export const experience = [
   {
-    role: "Network & Systems Administrator | Cloud Infrastructure & Operations (AWS & Azure)",
+    role: "Solution Architect",
     company: "Numeris",
     link: "https://www.linkedin.com/in/damanpreet-singh-chadha/",
     dates: "May 2022 – September 2026 · North York, Ontario, Canada",
-    detail: "Designed and supported an eight-account AWS Organization, built reusable Terraform modules across 3 environments, and replaced long-lived AWS credentials with GitHub Actions OIDC across 30+ repositories. Supported EKS and ECS platforms, built Azure AKS clusters and VNets for a data lake project, built Entra ID SSO for AWS, Salesforce and other apps, worked with security teams on vulnerability management, patching and remediation using Wiz, Darktrace, Security Hub, GuardDuty and Inspector, and covered 24x7 on-call (about 10 incidents and 8–10 daily Jira requests a week) for five engineering teams and 30+ engineers."
+    detail: "Designed and supported an eight-account AWS Organization using Control Tower and SCP guardrails. Built reusable Terraform modules across development, UAT and production, reviewing Terraform plans through GitHub pull requests and using workflows for fmt, validate, plan and security checks. Replaced long-lived AWS credentials with GitHub Actions OIDC and scoped IAM roles across 30+ repositories. Supported private EKS and ECS platforms, Kubernetes workloads and Argo CD; built Azure AKS clusters and VNets for a data lake project; and implemented Entra ID SSO for AWS, Salesforce and other applications. Worked with security teams on vulnerability management, patching and remediation using Wiz, Darktrace, Security Hub, GuardDuty and Inspector. Provided production support and 24x7 on-call coverage for five engineering teams and 30+ engineers."
   },
   {
     role: "Information Technology Manager",
@@ -211,7 +211,7 @@ export const highlights = [
   { tag: "CERTIFIED", text: "AWS Solutions Architect – Professional and AWS Serverless Demonstrated", href: "#education" },
   { tag: "AWS", text: "AWS infrastructure in Canada since 2022", href: "#experience" },
   { tag: "GOVERNANCE", text: "Multi-account AWS governance with Control Tower and SCPs", href: "#projects" },
-  { tag: "PLATFORM", text: "Terraform and private EKS platforms", href: "#projects" },
+  { tag: "PLATFORM", text: "Terraform, private EKS and GitOps platforms", href: "#projects" },
   { tag: "AZURE", text: "Azure AKS, VNets and Entra ID SSO alongside AWS", href: "#projects" },
   { tag: "SECURITY", text: "GitHub Actions OIDC across 30+ repositories", href: "#projects" },
   { tag: "VULN MGMT", text: "Vulnerability remediation with Wiz, Security Hub and Inspector", href: "#simulator" },
