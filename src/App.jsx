@@ -341,7 +341,6 @@ function App() {
         </section>
       </main>
       <TabBar />
-
       <footer className="site-footer section-wrap"><a href="#home" className="brand"><span className="brand-mark">DS</span><span>DAMANPREET<span className="brand-dot">.</span></span></a><span>Kitchener, Ontario, Canada · Cloud, Security &amp; Enterprise Infrastructure</span><a href="#home" className="back-top">BACK TO TOP ↑</a></footer>
     </div>
   );
