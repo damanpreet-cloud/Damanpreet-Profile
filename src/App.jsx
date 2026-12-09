@@ -248,7 +248,9 @@ function App() {
   <div className="about-grid">
     <div className="about-main">
       <p className="about-lead">
-        I am an IT Infrastructure and Cloud Architecture professional with <strong>20+ years of experience</strong> across enterprise networking, systems administration, infrastructure management, hybrid environments, and public cloud, including 4+ years of hands-on AWS cloud engineering experience in Canada. I am an AWS Certified Solutions Architect - Professional. My official Numeris title was Network and System Administrator, while my functional responsibilities extended across AWS Cloud Architecture, Senior Cloud and Platform Engineering, infrastructure automation, security, and production operations.
+        I am an IT Infrastructure and Cloud Architecture professional with <strong>20+ years of experience</strong> across enterprise networking, systems administration, infrastructure management, hybrid environments, and public cloud, including 4+ years of hands-on AWS cloud engineering experience in Canada.</p>
+      <p>
+      I am an AWS Certified Solutions Architect - Professional. My official Numeris title was Network and System Administrator, while my functional responsibilities extended across AWS Cloud Architecture, Senior Cloud and Platform Engineering, infrastructure automation, security, and production operations.
       </p>
 
       <p>
