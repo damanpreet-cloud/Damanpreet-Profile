@@ -196,7 +196,7 @@ function App() {
               <div className="availability"><span className="availability-dot" /> OPEN TO CLOUD ENGINEERING, PLATFORM, DEVOPS, SRE, ARCHITECTURE & CLOUD SECURITY ROLES</div>
               <p className="hero-kicker">HELLO, I'M</p>
               <h1>Damanpreet<br /><span className="gradient-text">Singh Chadha.</span></h1>
-              <h2>Senior Cloud & Platform Engineer <span className="hero-separator">/</span> AWS Solutions Architect</h2>
+              <h2>Senior Cloud & Platform Engineer <span className="hero-separator">|</span> AWS Solutions Architect</h2>
               <p className="hero-description">I design, engineer and operate secure, reliable and cost-conscious cloud platforms across AWS, Azure and hybrid infrastructure. My background combines hands-on platform engineering, DevOps, SRE practices, cloud security, enterprise networking and solution architecture.</p>
               <div className="hero-actions">
                 <a className="button button-primary button-pulse" href="#simulator"><Terminal size={16} /> Try the Simulation Lab</a>
