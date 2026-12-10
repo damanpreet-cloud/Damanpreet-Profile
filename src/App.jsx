@@ -261,35 +261,37 @@ function App() {
         </p>
       </div>
 
-      <div className="about-value-grid">
-        <article className="about-value-card">
-          <span className="about-value-index">01 / ARCHITECTURE</span>
-          <h4>Design with operational reality in mind</h4>
-          <p>AWS multi-account foundations, governance, hybrid connectivity and resilient infrastructure shaped around security, recovery, maintainability and cost.</p>
-        </article>
-        <article className="about-value-card">
-          <span className="about-value-index">02 / PLATFORM ENGINEERING</span>
-          <h4>Make delivery repeatable</h4>
-          <p>Reusable Terraform modules, S3 and DynamoDB remote state, GitHub Actions validation, security checks and OIDC-based access across 30+ repositories.</p>
-        </article>
-        <article className="about-value-card">
-          <span className="about-value-index">03 / CLOUD-NATIVE</span>
-          <h4>Support platforms beyond go-live</h4>
-          <p>Production EKS and ECS, Kubernetes, Docker, Argo CD, GitOps and autoscaling, alongside Azure AKS and Microsoft Entra ID integrations.</p>
-        </article>
-        <article className="about-value-card">
-          <span className="about-value-index">04 / SECURITY & RELIABILITY</span>
-          <h4>Build security into operations</h4>
-          <p>IAM, KMS, Secrets Manager, GuardDuty, Security Hub, Inspector, CloudTrail, Wiz and Darktrace, supported by observability and incident response practices.</p>
-        </article>
-      </div>
-
-      <div className="about-experience-note">
-        <div className="about-note-icon"><Network size={19} /></div>
-        <div>
-          <strong>From enterprise infrastructure to cloud architecture</strong>
-          <p>My foundation spans network engineering, Linux and Windows administration, Cisco and Palo Alto environments, VPC, Transit Gateway, Direct Connect, VPN, Route 53, Prometheus, Grafana, Splunk, Datadog and CloudWatch. I have also managed an 11–20 person IT team and continue to mentor engineers through design reviews, Terraform reviews and knowledge-sharing.</p>
-        </div>
+      <div className="about-full-story">
+        <p>
+          I am an IT Infrastructure and Cloud Architecture professional with <strong>20+ years of experience</strong> across enterprise networking, systems administration, infrastructure management, hybrid environments, and public cloud, including 4+ years of hands-on AWS cloud engineering experience in Canada.
+        </p>
+        <p>
+          I am an AWS Certified Solutions Architect - Professional. My official Numeris title was Network and System Administrator, while my functional responsibilities extended across AWS Cloud Architecture, Senior Cloud and Platform Engineering, infrastructure automation, security, and production operations.
+        </p>
+        <p>
+          My career has progressed from network engineering and Linux systems administration through infrastructure leadership to cloud architecture. That breadth helps me connect architectural decisions to the realities of security, operations, reliability, and cost.
+        </p>
+        <p>
+          My work usually sits where cloud architecture meets day-to-day engineering operations: building AWS environments, strengthening governance, and keeping Kubernetes platforms and infrastructure-as-code implementations reliable. I enjoy working closely with engineering teams because good architecture should solve real problems, simplify operations, and make delivery easier.
+        </p>
+        <p>
+          My recent work has focused on AWS foundations, multi-account governance, private Kubernetes platforms, hybrid connectivity, and infrastructure automation. I developed reusable Terraform modules, managed remote state using S3 and DynamoDB locking, and implemented GitHub Actions pipeline checks covering formatting, validation, planning, and security scanning. I also implemented OIDC-based AWS authentication across 30+ repositories, replacing long-lived credentials with short-lived credentials and least-privilege IAM roles.
+        </p>
+        <p>
+          I have supported production EKS and ECS environments using Kubernetes, Docker, Argo CD, GitOps, and autoscaling, alongside Azure AKS and Microsoft Entra ID integrations. My experience includes troubleshooting production Kubernetes issues using kubectl, reviewing infrastructure designs, recommending architectural changes, and implementing business-approved solutions for platforms supporting five engineering teams and 30+ engineers.
+        </p>
+        <p>
+          Security is part of how I build and operate platforms. I work with security teams on vulnerability management, patching, and remediation, using IAM, KMS, Secrets Manager, Security Hub, GuardDuty, Inspector, CloudTrail, and Athena for security posture reviews and investigations, alongside findings from Wiz and Darktrace.
+        </p>
+        <p>
+          For monitoring, observability, and incident triage, I have hands-on experience with Prometheus, Grafana, Splunk, Datadog, and Amazon CloudWatch. My infrastructure and networking background also includes AWS VPC, Transit Gateway, Direct Connect, VPN, Route 53, Palo Alto, Cisco networking, Linux, Windows, and hybrid connectivity.
+        </p>
+        <p>
+          I have also led people and infrastructure teams. I managed an 11–20 person IT team with direct reports and DevOps responsibilities. Today, I continue to mentor engineers through Terraform code reviews, architecture discussions, bi-weekly AWS knowledge-sharing sessions, and technical documentation.
+        </p>
+        <p>
+          Throughout my career, I have combined hands-on engineering with broader infrastructure and management experience. I understand what it takes to design, implement, secure, support, and continuously improve production environments. I believe in practical architecture, clear technical ownership, and building platforms that engineering teams can confidently operate, maintain, and scale.
+        </p>
       </div>
 
       <div className="about-executive-cta">
