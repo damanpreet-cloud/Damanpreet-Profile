@@ -284,6 +284,11 @@ export default function AboutSection() {
             <strong>11–20</strong>
             <small>Person IT team leadership experience</small>
           </div>
+          <div className="pa-stat-card">
+            <span>COST OPTIMIZATION</span>
+            <strong>$100K</strong>
+            <small>Cumulative cloud savings across initiatives (not annual)</small>
+          </div>
         </aside>
       </div>
 
