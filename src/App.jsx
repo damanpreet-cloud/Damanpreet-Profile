@@ -6,6 +6,7 @@ import {
   Terminal, Workflow, Zap, ChevronDown
 } from "lucide-react";
 import SimulationLab from "./components/SimulationLab.jsx";
+import AboutSection from "./components/AboutSection.jsx";
 import { expertise, experience, projects, repos, recommendations, education, certifications, learningCredentials, architectureTraining, languages, highlights } from "./data.js";
 
 const fadeUp = {
@@ -244,126 +245,7 @@ function App() {
 
         
 
-<section className="section section-wrap" id="about">
-  <SectionTitle
-    eyebrow="01 / ABOUT"
-    title="Engineering depth."
-    accent="Architectural thinking."
-  />
-
-  <div className="about-grid">
-    <div className="about-main">
-
-      <p className="about-lead">
-        I am an IT infrastructure and cloud architecture professional with
-        <strong> 20+ years of experience</strong> across enterprise networking,
-        systems administration, infrastructure management, hybrid environments
-        and public cloud, including 4+ years of hands-on AWS cloud engineering
-        experience in Canada. I am an
-        <strong> AWS Certified Solutions Architect – Professional</strong>.
-        My official Numeris title was Network and System Administrator, while
-        my functional responsibilities extended across AWS cloud architecture,
-        senior cloud and platform engineering, infrastructure automation,
-        security and production operations.
-      </p>
-
-      <p>
-        My career has progressed from network engineering and Linux systems
-        administration through infrastructure leadership to cloud architecture.
-        That breadth helps me connect architectural decisions to the realities
-        of security, operations, reliability and cost.
-      </p>
-
-      <p>
-        My recent work has focused on AWS foundations, multi-account governance,
-        private Kubernetes platforms, hybrid connectivity and infrastructure
-        automation. I developed reusable Terraform modules, managed remote
-        state using S3 and DynamoDB locking, and implemented GitHub Actions
-        pipeline checks covering formatting, validation, planning and security
-        scanning. I also implemented OIDC-based AWS authentication across
-        <strong> 30+ repositories</strong>, replacing long-lived credentials
-        with short-lived credentials and least-privilege IAM roles.
-      </p>
-
-      <p>
-        I have supported production EKS and ECS environments using Kubernetes,
-        Docker, Argo CD, GitOps and autoscaling, alongside Azure AKS and
-        Microsoft Entra ID integrations. My experience includes troubleshooting
-        production Kubernetes issues using kubectl, reviewing infrastructure
-        designs, recommending architectural changes and implementing
-        business-approved solutions for platforms supporting
-        <strong> five engineering teams and 30+ engineers</strong>.
-      </p>
-
-      <p>
-        Security is part of how I build and operate platforms. I work with
-        security teams on vulnerability management, patching and remediation,
-        using IAM, KMS, Secrets Manager, Security Hub, GuardDuty, Inspector,
-        CloudTrail and Athena for security posture reviews and investigations,
-        alongside findings from Wiz and Darktrace.
-      </p>
-
-      <p>
-        For monitoring, observability and incident triage, I have hands-on
-        experience with Prometheus, Grafana, Splunk, Datadog and Amazon
-        CloudWatch. My infrastructure and networking background also includes
-        AWS VPC, Transit Gateway, Direct Connect, VPN, Route 53, Palo Alto,
-        Cisco networking, Linux, Windows and hybrid connectivity.
-      </p>
-
-      <p>
-        I have also led people and infrastructure teams. I managed an
-        11–20 person IT team with direct reports and DevOps responsibilities.
-        Today, I continue to mentor engineers through Terraform code reviews,
-        architecture discussions, bi-weekly AWS knowledge-sharing sessions
-        and technical documentation.
-      </p>
-
-      <p>
-        Throughout my career, I have combined hands-on engineering with broader
-        infrastructure and management experience. I understand what it takes
-        to design, implement, secure, support and continuously improve
-        production environments. I believe in practical architecture, clear
-        technical ownership and building platforms that engineering teams can
-        confidently operate, maintain and scale.
-      </p>
-
-      <div className="about-callout">
-        <Award size={20} />
-        <div>
-          <strong>AWS Certified Solutions Architect – Professional</strong>
-          <span>
-            Practical architecture that balances resilience, security,
-            cost and operational supportability.
-          </span>
-        </div>
-      </div>
-
-    </div>
-
-    <div className="about-stats">
-
-      <div className="stat-card">
-        <span>PROFESSIONAL EXPERIENCE</span>
-        <strong>20<span>+</span></strong>
-        <small>Years across IT and infrastructure</small>
-      </div>
-
-      <div className="stat-card">
-        <span>ENGINEERING ENABLEMENT</span>
-        <strong>30<span>+</span></strong>
-        <small>Engineers supported across five teams</small>
-      </div>
-
-      <div className="stat-card">
-        <span>CUMULATIVE SAVINGS</span>
-        <strong>$100K</strong>
-        <small>Contributed across optimization initiatives (not annual)</small>
-      </div>
-
-    </div>
-  </div>
-</section>
+<AboutSection />
 
 
         <section className="section section-wrap" id="expertise">
