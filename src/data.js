@@ -34,7 +34,7 @@ export const experience = [
     role: "Information Technology Manager",
     company: "Get Your Solutions",
     dates: "January 2012 – April 2022 · Panchkula, India",
-    detail: "I led the IT function and managed a team of 11–20 people, including direct reports, with responsibility for IT support and DevOps/software delivery. The role combined people leadership with the practical work of keeping business systems, infrastructure and development services running.",
+    detail: "I led the IT function and managed a team of 11–20 people, including direct reports, with responsibility for IT support and software delivery. The role combined people leadership with the practical work of keeping business systems, infrastructure and development services running.",
     bullets: [
       { label: "IT leadership", text: "Set priorities for IT operations and technology initiatives, coordinated support and development teams, and worked with the team to improve service quality and day-to-day efficiency." },
       { label: "Infrastructure & connectivity", text: "Managed on-premises and cloud infrastructure, including servers, networking, connectivity and core business systems, with a focus on keeping services stable and available." },
@@ -227,7 +227,7 @@ export const projects = [
   {
     number: "13",
     title: "Production operations & incident response",
-    category: "SRE • Observability • On-call",
+    category: "Reliability • Observability • On-call",
     summary: "Supported 24x7 production operations for five engineering teams, handling roughly 10 incidents a week with Prometheus, Grafana, Splunk, Datadog and CloudWatch for monitoring, root-cause analysis and written runbooks.",
     outcome: "Incidents handled consistently, with each fix written down for the next time.",
     tags: ["Datadog", "CloudWatch", "Grafana", "Athena", "Runbooks"]
@@ -265,6 +265,7 @@ export const education = [
 // Add ONLY examinations you have successfully passed. While this list is empty, the section is hidden.
 export const certifications = [
   { title: "AWS Certified Solutions Architect – Professional", detail: "Amazon Web Services · certification exam passed", year: "2026", url: "https://www.credly.com/badges/9c557a99-e420-433a-94c6-8925423825b4/" },
+  { title: "AWS Incident Response Demonstrated", detail: "Amazon Web Services · hands-on AWS environment exam passed", year: "2026", url: "https://www.credly.com/badges/17b22bc8-bc95-496d-86dc-d39a2872f2c4" },
   { title: "AWS Serverless Demonstrated", detail: "Amazon Web Services · hands-on AWS environment exam passed", year: "2026",url: "https://www.credly.com/badges/d6bb6324-52be-4d2f-8c92-7f79265b6fba" },
   { title: "AWS Certified Solutions Architect – Associate", detail: "Amazon Web Services · certification exam passed", year: "2022",url: "https://www.credly.com/badges/4bfa5b0b-1dd3-43f4-bdab-e3f988cdf168" }
 ];
@@ -288,7 +289,7 @@ export const architectureTraining = [
 // The $100K figure is cumulative across initiatives (not annual).
 export const highlights = [
   { tag: "EXPERIENCE", text: "20+ years in IT, including 4+ years of AWS engineering in Canada", href: "#experience" },
-  { tag: "CERTIFIED", text: "AWS Solutions Architect – Professional and AWS Serverless Demonstrated", href: "#education" },
+  { tag: "CERTIFIED", text: "AWS Solutions Architect – Professional, Incident Response and Serverless Demonstrated", href: "#education" },
   { tag: "RELIABILITY", text: "24x7 on-call for five teams: incident response, root cause analysis and runbooks", href: "#experience" },
   { tag: "GOVERNANCE", text: "Multi-account AWS governance with Control Tower and SCPs", href: "#projects" },
   { tag: "PLATFORM", text: "Terraform, private EKS and GitOps platforms", href: "#projects" },

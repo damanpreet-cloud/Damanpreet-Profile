@@ -194,11 +194,11 @@ function App() {
         <section className="hero section-wrap" id="home">
           <div className="hero-grid">
             <motion.div className="hero-copy" initial="hidden" animate="visible" variants={fadeUp}>
-              <div className="availability"><span className="availability-dot" /> OPEN TO CLOUD ENGINEERING, PLATFORM ENGINEERING, DEVOPS & SOLUTIONS ARCHITECTURE ROLES</div>
+              <div className="availability"><span className="availability-dot" /> OPEN TO CLOUD SECURITY, CLOUD & PLATFORM ENGINEERING AND SOLUTIONS ARCHITECTURE ROLES</div>
               <p className="hero-kicker">HELLO, I'M</p>
               <h1>Damanpreet<br /><span className="gradient-text">Singh Chadha.</span></h1>
-              <h2> AWS Solutions Architect <span className="hero-separator">|</span> Senior Cloud & Platform Engineer </h2>
-              <p className="hero-description">I design, engineer and operate secure, reliable and cost-conscious cloud platforms across AWS, Azure and hybrid infrastructure. My background combines hands-on platform engineering, DevOps, SRE practices, cloud security, enterprise networking and solution architecture.</p>
+              <h2> AWS Solutions Architect <span className="hero-separator">|</span> Cloud Security & Platform Engineer </h2>
+              <p className="hero-description">I design, engineer and operate secure, reliable and cost-conscious cloud platforms across AWS, Azure and hybrid infrastructure. My background combines cloud security and governance (IAM, SCP guardrails, short-lived pipeline credentials, vulnerability remediation) with platform engineering, enterprise networking and solution architecture.</p>
               <div className="hero-actions">
                 <a className="button button-primary button-pulse" href="#simulator"><Terminal size={16} /> Try the Simulation Lab</a>
                 <a className="button button-outline" href="https://www.linkedin.com/in/damanpreet-singh-chadha/" target="_blank" rel="noreferrer"><Linkedin size={16} /> View LinkedIn</a>
@@ -211,7 +211,7 @@ function App() {
                 <i />
                 <div><strong>30+</strong><span>Engineers supported</span></div>
               </div>
-              <p className="hero-cert"><Award size={14} /> AWS Certified Solutions Architect – Professional</p>
+              <p className="hero-cert"><Award size={14} /> AWS Solutions Architect – Professional · AWS Incident Response Demonstrated</p>
             </motion.div>
             <motion.div className="hero-visual" initial={{ opacity: 0, scale: 0.94 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.8 }}>
               <div className="orbit orbit-one" /><div className="orbit orbit-two" />
@@ -318,7 +318,7 @@ function App() {
           <div className="contact-panel">
             <span className="eyebrow">LET'S CONNECT</span>
             <h2>Have a cloud challenge<br /><span className="gradient-text">worth solving?</span></h2>
-            <p>I'm exploring opportunities across Ontario in Senior Cloud Engineering, Cloud Platform Engineering, Senior DevOps and AWS Solutions Architecture.</p>
+            <p>I'm exploring opportunities across Ontario in Cloud Security, Senior Cloud and Platform Engineering, and AWS Solutions Architecture.</p>
             <div className="contact-actions">
               <a className="button button-primary" href="mailto:only.daman@gmail.com"><Mail size={16} /> Email me</a>
               <a className="button button-outline" href="https://www.linkedin.com/in/damanpreet-singh-chadha/" target="_blank" rel="noreferrer"><Linkedin size={16} /> LinkedIn <ArrowUpRight size={14} /></a>

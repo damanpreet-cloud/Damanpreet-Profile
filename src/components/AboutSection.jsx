@@ -67,7 +67,7 @@ const careerSections = [
   },
   {
     icon: Code2,
-    title: "Infrastructure Automation & DevOps",
+    title: "Infrastructure Automation",
     text: "I build reusable Terraform modules and automation workflows, including remote state management and GitHub Actions pipelines for formatting, validation, planning and security checks. I have also implemented OIDC-based AWS authentication across 30+ repositories, replacing long-lived credentials with short-lived access and least-privilege roles.",
   },
   {
@@ -83,7 +83,7 @@ const careerSections = [
   {
     icon: Users,
     title: "Leadership & Engineering Enablement",
-    text: "I have led infrastructure and IT teams, including managing an 11–20 person team with direct reports and DevOps responsibilities. I continue to support engineering teams through Terraform code reviews, architecture discussions, knowledge-sharing sessions and technical documentation.",
+    text: "I have led infrastructure and IT teams, including managing an 11–20 person team with direct reports and software delivery responsibilities. I continue to support engineering teams through Terraform code reviews, architecture discussions, knowledge-sharing sessions and technical documentation.",
   },
 ];
 
